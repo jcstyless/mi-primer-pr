@@ -8,8 +8,9 @@ Un Pull Request (PR) es una forma de proponer cambios en un repositorio. Permite
 
 ## Flujo básico
 
-1. Crea una rama nueva
-2. Haz tus cambios
-3. Abre un Pull Request
-4. Espera la revisión
-5. Fusiona los cambios
+1. Crea una rama nueva: `git checkout -b mi-rama`
+2. Haz tus cambios y guárdalos: `git add . && git commit -m "mensaje"`
+3. Sube la rama: `git push origin mi-rama`
+4. Abre un Pull Request en GitHub
+5. Espera la revisión y aprobación
+6. Fusiona los cambios en `main`
